@@ -1,6 +1,33 @@
 {
+  "428B69E0-CC3A-47B9-880A-ED862A74417E" : {
+    "objectMetadataList" : [
+
+    ]
+  },
+  "A1AD5BF7-D062-443E-B992-BC24AD36CA4E" : {
+    "objectMetadataList" : [
+      [
+        "A1AD5BF7-D062-443E-B992-BC24AD36CA4E",
+        "root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
   "C6A7F375-BFE9-46E0-9EA6-1A6B150F43FD" : {
     "objectMetadataList" : [
+      [
+        "C6A7F375-BFE9-46E0-9EA6-1A6B150F43FD",
+        "Root",
+        "SkyDome"
+      ],
+      {
+        "disallowsFraming" : true,
+        "isExpanded" : true,
+        "isLocked" : false
+      },
       [
         "C6A7F375-BFE9-46E0-9EA6-1A6B150F43FD",
         "Root"
@@ -17,16 +44,6 @@
       ],
       {
         "disallowsFraming" : false,
-        "isExpanded" : false,
-        "isLocked" : false
-      },
-      [
-        "C6A7F375-BFE9-46E0-9EA6-1A6B150F43FD",
-        "Root",
-        "SkyDome"
-      ],
-      {
-        "disallowsFraming" : true,
         "isExpanded" : false,
         "isLocked" : false
       }
